@@ -1,0 +1,8 @@
+pf_follower:
+  ros__parameters:
+    follow_distance: 1.2    # [m] distance to keep from the person
+    lost_after: 1.0         # [s] without a target measurement -> LOST
+    search_time: 30.0       # [s] after the loss -> STOP
+    resend_distance: 0.3    # [m] re-send the Nav2 goal when the person moved this much
+    resend_period: 2.0      # [s] ... or at least this often
+    rate: 4.0               # [Hz] state machine rate

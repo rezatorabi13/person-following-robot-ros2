@@ -1,0 +1,15 @@
+# BoT-SORT settings for the person-following robot (Ultralytics tracker format).
+# Thresholds are lower than Ultralytics' defaults: the robot's camera is low, so people close to the robot
+# are cut off at the shoulders, and the detector is less confident about half a person.
+tracker_type: botsort
+track_high_thresh: 0.3      # first association stage: confident detections
+track_low_thresh: 0.1       # second stage (ByteTrack idea): weak detections may continue existing tracks
+new_track_thresh: 0.3       # minimum confidence to start a new track
+track_buffer: 30            # frames a lost track is kept (3 s at 10 Hz)
+match_thresh: 0.8
+fuse_score: true
+gmc_method: sparseOptFlow   # camera-motion compensation: the camera moves with the robot
+proximity_thresh: 0.5
+appearance_thresh: 0.8
+with_reid: false
+model: auto

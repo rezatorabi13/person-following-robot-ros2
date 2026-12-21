@@ -1,0 +1,14 @@
+pf_perception:
+  ros__parameters:
+    model: "~/pf_models/yolo26s-pose.pt"   # YOLO26 pose model (person boxes + 17 body keypoints)
+    device: ""                     # "" = GPU if available, "cpu", or "0"
+    imgsz: 640
+    confidence: 0.1
+    map_frame: "map"
+    registration_mode: "auto"      # gesture | closest | auto (gesture first, closest person after fallback_after_s)
+    gesture_hold_s: 1.0            # a hand must stay raised this long [s]
+    fallback_after_s: 8.0
+    register_max_distance: 4.0     # [m]
+    reacquire_radius: 1.0          # [m], grows with walk_speed x time lost
+    walk_speed: 0.8                # [m/s]
+    max_speed: 2.0                 # [m/s] faster apparent motion = measurement not trusted

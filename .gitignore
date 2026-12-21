@@ -1,0 +1,14 @@
+# Recorded runs (camera frames + logs) are large: keep only the rendered media
+media/run_*/
+
+# Model weights and downloaded clips
+*.pt
+*.onnx
+*.engine
+
+# Python / ROS build outputs
+__pycache__/
+*.pyc
+build/
+install/
+log/

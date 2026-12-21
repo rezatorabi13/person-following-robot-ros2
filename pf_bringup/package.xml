@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
+<package format="3">
+  <name>pf_bringup</name>
+  <version>1.0.0</version>
+  <description>Simulation bringup: depot world with walking people, TurtleBot 4 with a 640x480 RGB-D camera, Nav2, perception and follower.</description>
+  <maintainer email="maintainer@example.com">person-following-robot-ros2</maintainer>
+  <license>AGPL-3.0-only</license>
+
+  <exec_depend>pf_perception</exec_depend>
+  <exec_depend>pf_follower</exec_depend>
+  <exec_depend>nav2_bringup</exec_depend>
+  <exec_depend>nav2_minimal_tb4_sim</exec_depend>
+  <exec_depend>nav2_minimal_tb4_description</exec_depend>
+  <exec_depend>ros_gz</exec_depend>
+  <exec_depend>xacro</exec_depend>
+  <exec_depend>python3-yaml</exec_depend>
+  <exec_depend>python3-numpy</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>
