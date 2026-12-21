@@ -1,3 +1,5 @@
+![banner](media/banner.png)
+
 # ros2-person-following-robot
 
 **A mobile robot that finds the person who raises a hand and follows them through a warehouse, avoiding obstacles along the way.** Built with ROS 2 Jazzy, Nav2 and Gazebo Harmonic, on a simulated TurtleBot 4.
